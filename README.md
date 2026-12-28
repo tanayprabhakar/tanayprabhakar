@@ -1,9 +1,49 @@
-<img src="boysittingincharwithcoffee.gif" width="100%" height="500px">
-<h1 align="center">Hi, I'm Tanay Prabhakar</h1>
-<h6 align="center">Passionate about data science, finance, and cybersecurity, I thrive at the intersection of these dynamic fields. With a background in Computer Science Engineering, I'm dedicated to leveraging data-driven insights for solving complex problems. Whether it's exploring predictive analytics in finance, strengthening cybersecurity measures through machine learning, or delving into the depths of data visualization, I'm committed to continuous learning and innovation. Let's connect and collaborate on projects that push the boundaries of what's possible in these exciting domains.</h5>
+<p align="center">
+  <img src="boysittingincharwithcoffee.gif" width="100%" alt="Someone working at a desk late at night, city lights outside the window">
+</p>
 
+<h1 align="center">Hi, I'm Tanay</h1>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tanayprabhakar&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="keyboardtyping.gif" height="146px" width="270px">
+<p align="center">
+  By day, RL environments at Arcfront. By night, whatever this is.
+  <br><br>
+  <a href="https://www.linkedin.com/in/tanayprabhakar/"><img src="icons/linkedin.svg" width="38" height="38" align="absmiddle" alt="LinkedIn" title="LinkedIn"></a>
+  &nbsp;
+  <a href="https://x.com/tanayprabhakar_"><img src="icons/x.svg" width="38" height="38" align="absmiddle" alt="X" title="X"></a>
+</p>
+
+### After hours
+
+Most nights I'm fixing a bug in somebody else's project, building a small world for an agent to get lost in, or arguing with a backtest that looks far too good.
+
+None of it is urgent. I still stay up for it.
+
+### Things I made because I wanted them
+
+<a href="https://github.com/tanayprabhakar/Quant-Analytics-Tool"><img src="icons/quant.svg" width="30" height="30" align="absmiddle" alt="Quant Analytics Tool on GitHub" title="Quant Analytics Tool on GitHub"></a>&nbsp; **Quant Analytics Tool** tests trading ideas on 250+ NSE stocks. A team project, and I built most of it. &nbsp;<a href="https://quant-analytics-tool.vercel.app/"><img src="icons/play.svg" width="24" height="24" align="absmiddle" alt="Try Quant Analytics Tool" title="Try Quant Analytics Tool"></a>
+
+<a href="https://github.com/tanayprabhakar/SEC-10K-gen-ai"><img src="icons/filings.svg" width="30" height="30" align="absmiddle" alt="SEC-10K on GitHub" title="SEC-10K on GitHub"></a>&nbsp; **SEC-10K** answers questions about company filings and shows you the passage each answer came from.
+
+<a href="https://github.com/tanayprabhakar/waypoint"><img src="icons/waypoint.svg" width="30" height="30" align="absmiddle" alt="Waypoint on GitHub" title="Waypoint on GitHub"></a>&nbsp; **Waypoint** is a planner for busy heads. It shows you one thing to do, not twenty. &nbsp;<a href="https://tanayprabhakar.github.io/waypoint/app/"><img src="icons/play.svg" width="24" height="24" align="absmiddle" alt="Try Waypoint" title="Try Waypoint"></a>
+
+<a href="https://github.com/tanayprabhakar/lens"><img src="icons/lens.svg" width="30" height="30" align="absmiddle" alt="Lens on GitHub" title="Lens on GitHub"></a>&nbsp; **Lens** turns X into a study desk, without the ads or the algorithm.
+
+### Other people's code
+
+<a href="https://github.com/pulls?q=is%3Apr+author%3Atanayprabhakar+is%3Apublic+sort%3Acreated-desc+created%3A%3E2026-12-01"><img src="icons/pull.svg" width="30" height="30" align="absmiddle" alt="My pull requests" title="My pull requests"></a>&nbsp; I've started fixing bugs in open source tools, including Svelte, Poetry and astroid.
+
+<br>
+
+<img src="keyboardtyping.gif" align="right" width="46%" alt="Hands typing on an old beige keyboard">
+
+### Right now
+
+**Watching:** markets, and whatever the economy is doing
+
+**Running on:** black coffee and Monster
+
+**Thinking like:** Moriarty, minus the crime
+
+**Gym:** yes, even before a deadline
+
+<br clear="both">
