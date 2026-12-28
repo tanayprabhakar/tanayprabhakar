@@ -7,9 +7,8 @@
 <p align="center">
   By day, RL environments at Arcfront. By night, whatever this is.
   <br><br>
-  <a href="https://www.linkedin.com/in/tanayprabhakar/"><img src="icons/linkedin.svg" width="38" height="38" align="absmiddle" alt="LinkedIn" title="LinkedIn"></a>
-  &nbsp;
-  <a href="https://x.com/tanayprabhakar_"><img src="icons/x.svg" width="38" height="38" align="absmiddle" alt="X" title="X"></a>
+  <a href="https://www.linkedin.com/in/tanayprabhakar/"><img src="buttons/linkedin.svg" height="34" align="absmiddle" alt="LinkedIn"></a>
+  <a href="https://x.com/tanayprabhakar_"><img src="buttons/x.svg" height="34" align="absmiddle" alt="X"></a>
 </p>
 
 ### After hours
@@ -20,17 +19,27 @@ None of it is urgent. I still stay up for it.
 
 ### Things I made because I wanted them
 
-<a href="https://github.com/tanayprabhakar/Quant-Analytics-Tool"><img src="icons/quant.svg" width="30" height="30" align="absmiddle" alt="Quant Analytics Tool on GitHub" title="Quant Analytics Tool on GitHub"></a>&nbsp; **Quant Analytics Tool** tests trading ideas on 250+ NSE stocks. A team project, and I built most of it. &nbsp;<a href="https://quant-analytics-tool.vercel.app/"><img src="icons/play.svg" width="24" height="24" align="absmiddle" alt="Try Quant Analytics Tool" title="Try Quant Analytics Tool"></a>
+**Quant Analytics Tool** tests trading ideas on 250+ NSE stocks. A team project, and I built most of it.
+<br>
+<a href="https://github.com/tanayprabhakar/Quant-Analytics-Tool"><img src="buttons/code.svg" height="24" align="absmiddle" alt="Quant Analytics Tool code"></a> <a href="https://quant-analytics-tool.vercel.app/"><img src="buttons/live.svg" height="24" align="absmiddle" alt="Quant Analytics Tool live version"></a>
 
-<a href="https://github.com/tanayprabhakar/SEC-10K-gen-ai"><img src="icons/filings.svg" width="30" height="30" align="absmiddle" alt="SEC-10K on GitHub" title="SEC-10K on GitHub"></a>&nbsp; **SEC-10K** answers questions about company filings and shows you the passage each answer came from.
+**SEC-10K** answers questions about company filings and shows you the passage each answer came from.
+<br>
+<a href="https://github.com/tanayprabhakar/SEC-10K-gen-ai"><img src="buttons/code.svg" height="24" align="absmiddle" alt="SEC-10K code"></a>
 
-<a href="https://github.com/tanayprabhakar/waypoint"><img src="icons/waypoint.svg" width="30" height="30" align="absmiddle" alt="Waypoint on GitHub" title="Waypoint on GitHub"></a>&nbsp; **Waypoint** is a planner for busy heads. It shows you one thing to do, not twenty. &nbsp;<a href="https://tanayprabhakar.github.io/waypoint/app/"><img src="icons/play.svg" width="24" height="24" align="absmiddle" alt="Try Waypoint" title="Try Waypoint"></a>
+**Waypoint** is a planner for busy heads. It shows you one thing to do, not twenty.
+<br>
+<a href="https://github.com/tanayprabhakar/waypoint"><img src="buttons/code.svg" height="24" align="absmiddle" alt="Waypoint code"></a> <a href="https://tanayprabhakar.github.io/waypoint/app/"><img src="buttons/live.svg" height="24" align="absmiddle" alt="Waypoint live version"></a>
 
-<a href="https://github.com/tanayprabhakar/lens"><img src="icons/lens.svg" width="30" height="30" align="absmiddle" alt="Lens on GitHub" title="Lens on GitHub"></a>&nbsp; **Lens** turns X into a study desk, without the ads or the algorithm.
+**Lens** turns X into a study desk, without the ads or the algorithm.
+<br>
+<a href="https://github.com/tanayprabhakar/lens"><img src="buttons/code.svg" height="24" align="absmiddle" alt="Lens code"></a>
 
 ### Other people's code
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3Atanayprabhakar+is%3Apublic+sort%3Acreated-desc+created%3A%3E2026-12-01"><img src="icons/pull.svg" width="30" height="30" align="absmiddle" alt="My pull requests" title="My pull requests"></a>&nbsp; I've started fixing bugs in open source tools, including Svelte, Poetry and astroid.
+I've started fixing bugs in open source tools, including Svelte, Poetry and astroid.
+<br>
+<a href="https://github.com/pulls?q=is%3Apr+author%3Atanayprabhakar+is%3Apublic+sort%3Acreated-desc+created%3A%3E2026-12-01"><img src="buttons/pulls.svg" height="24" align="absmiddle" alt="My pull requests"></a>
 
 <br>
 
