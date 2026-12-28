@@ -19,7 +19,7 @@ None of it is urgent. I still stay up for it.
 
 ### Things I made because I wanted them
 
-**Quant Analytics Tool** tests trading ideas on 250+ NSE stocks. A team project, and I built most of it.
+**Quant Analytics Tool** tests trading ideas on 220+ NSE stocks. A team project, and I built most of it.
 <br>
 <a href="https://github.com/tanayprabhakar/Quant-Analytics-Tool"><img src="buttons/code.svg" height="24" align="absmiddle" alt="Quant Analytics Tool code"></a> <a href="https://quant-analytics-tool.vercel.app/"><img src="buttons/live.svg" height="24" align="absmiddle" alt="Quant Analytics Tool live version"></a>
 
